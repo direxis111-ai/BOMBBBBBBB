@@ -1,0 +1,8 @@
+{
+  "key.spotifylyrics.open": "Open Spotify Lyrics settings",
+  "key.spotifylyrics.resync": "Song restarted (resync lyrics)",
+  "key.spotifylyrics.holo": "Toggle lyrics in the world",
+  "key.spotifylyrics.sync_earlier": "Lyrics earlier (+100 ms, this song)",
+  "key.spotifylyrics.sync_later": "Lyrics later (-100 ms, this song)",
+  "category.spotifylyrics": "Spotify Lyrics HUD"
+}

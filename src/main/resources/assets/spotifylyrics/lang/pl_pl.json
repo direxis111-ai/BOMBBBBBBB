@@ -1,0 +1,8 @@
+{
+  "key.spotifylyrics.open": "Otwórz ustawienia Spotify Lyrics",
+  "key.spotifylyrics.resync": "Piosenka od nowa (resync tekstu)",
+  "key.spotifylyrics.holo": "Włącz/wyłącz napisy w świecie",
+  "key.spotifylyrics.sync_earlier": "Tekst wcześniej (+100 ms, ta piosenka)",
+  "key.spotifylyrics.sync_later": "Tekst później (-100 ms, ta piosenka)",
+  "category.spotifylyrics": "Spotify Lyrics HUD"
+}
